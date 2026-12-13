@@ -1,4 +1,4 @@
-# Olá, eu sou o Luiz Henrik! 👋
+# Olá, eu sou o Luiz Henrik
 
 ### Estudante de Análise e Desenvolvimento de Sistemas | Desenvolvimento Web
 
